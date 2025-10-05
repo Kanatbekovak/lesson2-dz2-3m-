@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// body {
+//     display: flex;
+//     min-height: 100vh;
+//     justify-content: center;
+//     align-items: center;
+//     gap: 20px;
+// }
+
+// button {
+//     width: 200px;
+//     padding: 20px;
+//     font-size: 20px;
+//     cursor: pointer;
+//     border: none;
+//     border-radius: 10px;
+//     color: white;
+//     background-color: grey;
+//     background-color: blueviolet;
+//     transition: background-color 0.3s;
+// }
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100vw;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.button {
+    width: 80px;
+    height: 80px;
+    font-size: 48px;
+    font-weight: bold;
+    border-radius: 15px;
+    background-color: transparent;
+    cursor: pointer;
+
+}
+
+p {
+    font-size: 60px;
+}
+
+.buttons button:nth-child(1) {
+  border: 2px solid rgb(121, 0, 0);
+  color: white;
+  background-color: red;
+}
+
+.buttons button:nth-child(2) {
+  border: 2px solid rgb(1, 106, 1);
+  color: white;
+  background-color: lime;
+}
+
+
+#tracker {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    border: 2px solid grey;
+    background-color: transparent;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cords {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 45px;
+    }
+
+input {
+    font-size: 20px;
+    border: 2px solid grey;
+    padding: 5px;
+}
